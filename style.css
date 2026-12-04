@@ -147,6 +147,23 @@ h2:first-of-type { margin-top: 0; }
   margin-top: 3px;
 }
 
+/* Click-to-expand abstract: <details class="abstract"> inside a .paper */
+.paper .abstract {
+  margin-top: 3px;
+  font-size: 0.9rem;
+}
+
+.paper .abstract summary {
+  color: var(--link);
+  cursor: pointer;
+  width: fit-content;
+}
+
+.paper .abstract p {
+  margin-top: 0.5em;
+  line-height: 1.6;
+}
+
 /* ---- Footer ---- */
 footer {
   border-top: 1px solid var(--rule);

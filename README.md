@@ -41,6 +41,14 @@ click "Commit changes". The live site updates in about a minute.
 Or, if you use GitHub Desktop: edit the file locally in any text editor,
 then Commit + Push in GitHub Desktop.
 
+**Abstracts:** the defense attorney paper has a click-to-expand abstract
+on the Research page: the `<details class="abstract">` block under that
+paper in `research.html`. To change it, edit the paragraph inside the
+block. To give another paper one, copy the whole block into that paper's
+`<div class="paper">`, just below its status line. Text copied out of a
+PDF often comes with words run together and hyphens left over from line
+breaks ("con-tracted"), so read it over after pasting.
+
 **Replacing the headshot:** overwrite `images/profile.jpg`. Resize it to
 roughly 700px wide first so the page stays fast.
 
