@@ -161,3 +161,78 @@ footer {
   .profile { flex-direction: column; gap: 28px; }
   .profile-side { width: 100%; max-width: 240px; }
 }
+
+/* ---- Course schedule page ---- */
+main.wide { max-width: 980px; }
+
+.intro { margin: 0 0 2.2em; }
+.muted { color: var(--ink-soft); }
+
+.key-dates { list-style: none; padding: 0; margin: 0; }
+.key-dates li { margin: 0 0 0.55em; display: flex; gap: 0.6em; }
+.key-dates li > span:last-child { flex: 1; }
+.kd-date {
+  flex: 0 0 7em;
+  padding-top: 0.15em;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.key-dates .muted { font-size: 0.9rem; }
+
+.schedule {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+.schedule thead th {
+  text-align: left;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-soft);
+  font-weight: 600;
+  padding: 0 10px 8px;
+  border-bottom: 2px solid var(--ink);
+}
+.schedule td { padding: 10px; vertical-align: top; border-bottom: 1px solid var(--rule); }
+.schedule tr.week th {
+  text-align: left;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-soft);
+  font-weight: 600;
+  padding: 22px 10px 6px;
+  border-bottom: 1px solid var(--rule);
+}
+.schedule td.date { white-space: nowrap; font-family: Helvetica, Arial, sans-serif; font-size: 0.82rem; }
+.schedule .dow { display: inline-block; width: 2.4em; color: var(--ink-soft); }
+.schedule td.topic { width: 34%; }
+.schedule ul { margin: 0; padding-left: 1.1em; }
+.schedule ul.due { padding-left: 0; list-style: none; }
+.schedule ul.due li {
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+.schedule ul.due li::before { content: "\2192\00a0"; color: var(--ink-soft); }
+.schedule .note { margin: 4px 0 0; font-size: 0.85rem; color: var(--ink-soft); font-style: italic; }
+.schedule tr.exam td { background: #fdf3e7; }
+.schedule tr.exam td.topic { font-weight: bold; }
+.schedule tr.noclass td.topic { color: var(--ink-soft); font-style: italic; }
+.schedule tr.offday td { padding-top: 6px; padding-bottom: 6px; }
+
+@media (max-width: 720px) {
+  .schedule thead { display: none; }
+  .schedule, .schedule tbody, .schedule tr, .schedule td { display: block; width: 100%; }
+  .schedule td { border-bottom: none; padding: 2px 0; }
+  .schedule td.topic { width: 100%; }
+  .schedule td:empty { display: none; }
+  .schedule tr:not(.week) { padding: 10px 6px; border-bottom: 1px solid var(--rule); }
+  .schedule tr.week th { display: block; padding: 22px 0 6px; }
+  .schedule ul.due li { white-space: normal; }
+}

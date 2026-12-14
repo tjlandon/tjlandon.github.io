@@ -7,6 +7,8 @@ https://tjlandon.github.io
 
 - `index.html` — home page (photo, contact info, bio, CV link)
 - `research.html` — publications, working papers, works in progress
+- `micro-schedule.html` — Fall 2026 Intermediate Micro Theory 1 schedule
+  (built from the Learning Suite calendar; linked as "Teaching" in the nav)
 - `style.css` — shared stylesheet (colors, fonts, layout)
 - `images/profile.jpg` — headshot shown on the home page
 - `files/CV.pdf` — the CV, hosted here and linked from the home page
